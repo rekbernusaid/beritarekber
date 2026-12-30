@@ -59,7 +59,7 @@ function renderDetail(post) {
     </div>
 
     <div class="detail-content">
-      ${post.content || `<p>${post.description}</p>`}
+      ${post.content || <p>${post.description}</p>}
     </div>
   `;
 }
